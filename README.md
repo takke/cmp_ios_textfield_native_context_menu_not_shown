@@ -12,7 +12,7 @@ Minimal Compose Multiplatform 1.11.0-beta03 reproducer for an iOS-only bug:
 - Kotlin: 2.3.21
 - Compose Multiplatform: 1.11.0-beta03
 - Gradle: 9.5.0
-- Tested on: iOS Simulator (Xcode 26.4.1)
+- Tested on: iPhone 14 (real device); built with Xcode 26.0.1
 
 ## Project layout
 - `shared/` — Kotlin Multiplatform module with `iosArm64` / `iosSimulatorArm64` targets.
